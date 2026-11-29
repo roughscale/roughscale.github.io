@@ -6,10 +6,10 @@ copyright: "Roughscale"
 description: >-
   Independent research into the use of AI for offensive cybersecurity, covering
   LLM pentesting agents, benchmarking, and adversary simulation.
-url: "https://boloughlin.github.io"  # update to your actual GitHub Pages URL
-baseurl: ""  # update if your repo is not at the root (e.g. "/repo-name")
+url: "https://roughscale.github.io"
+baseurl: ""
 
-repository: "boloughlin/research-blog-site"  # update to your actual repo
+repository: "roughscale/roughscale.github.io"
 
 # Theme skin: "default", "air", "aqua", "contrast", "dark", "dirt",
 #             "neon", "mint", "plum", "sunrise"
